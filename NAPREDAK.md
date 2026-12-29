@@ -1,12 +1,12 @@
 # Napredak
 
-**Sledeće:** korak 3 (`style.css` je napravljen, ostaju commit i vežba sa `diff`, `restore` i `log`)
+**Sledeće:** korak 4 (`app.js` je napravljen, ostaju vežba čitanja greške i commit)
 
 ## Plan
 
 - [x] 1. Terminal i podešavanje git-a (ime, email, `git init`)
 - [x] 2. HTML stranica sa formom za unos i prvi commit (`status`, `add`, `commit`)
-- [ ] 3. Izgled stranice (CSS); `log`, `diff` i vraćanje izmena
+- [x] 3. Izgled stranice (CSS); `log`, `diff` i vraćanje izmena
 - [ ] 4. Dugme "Dodaj" prikazuje vežbu u listi (JavaScript); čitanje grešaka u pregledaču
 - [ ] 5. Čuvanje unosa posle zatvaranja pregledača (localStorage)
 - [ ] 6. Povezivanje sa GitHub-om (`remote`, `push`)
