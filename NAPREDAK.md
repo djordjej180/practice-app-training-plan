@@ -1,6 +1,6 @@
 # Napredak
 
-**Sledeće:** korak 5 (čuvanje u localStorage je dodato, ostaju provera i commit)
+**Sledeće:** korak 6 (napraviti repozitorijum na GitHub-u, pa `remote` i `push`)
 
 ## Plan
 
@@ -8,7 +8,7 @@
 - [x] 2. HTML stranica sa formom za unos i prvi commit (`status`, `add`, `commit`)
 - [x] 3. Izgled stranice (CSS); `log`, `diff` i vraćanje izmena
 - [x] 4. Dugme "Dodaj" prikazuje vežbu u listi (JavaScript); čitanje grešaka u pregledaču
-- [ ] 5. Čuvanje unosa posle zatvaranja pregledača (localStorage)
+- [x] 5. Čuvanje unosa posle zatvaranja pregledača (localStorage)
 - [ ] 6. Povezivanje sa GitHub-om (`remote`, `push`)
 - [ ] 7. Brisanje unosa, na posebnoj grani (branch)
 - [ ] 8. Pull request, `merge` i `pull`
