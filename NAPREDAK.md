@@ -1,6 +1,6 @@
 # Napredak
 
-**Sledeće:** korak 7 (na grani `brisanje-unosa` je dodat kod za brisanje, ostaju provera, commit i push grane)
+**Sledeće:** korak 8 (pull request za granu `brisanje-unosa`, `merge`, pa `pull` na `main`)
 
 ## Plan
 
@@ -10,7 +10,7 @@
 - [x] 4. Dugme "Dodaj" prikazuje vežbu u listi (JavaScript); čitanje grešaka u pregledaču
 - [x] 5. Čuvanje unosa posle zatvaranja pregledača (localStorage)
 - [x] 6. Povezivanje sa GitHub-om (`remote`, `push`)
-- [ ] 7. Brisanje unosa, na posebnoj grani (branch)
+- [x] 7. Brisanje unosa, na posebnoj grani (branch)
 - [ ] 8. Pull request, `merge` i `pull`
 - [ ] 9. Objavljivanje preko GitHub Pages
 - [ ] 10. Samostalna mala izmena, od koda do objave
