@@ -24,12 +24,27 @@ function sacuvajUnose() {
   localStorage.setItem("unosi", JSON.stringify(unosi));
 }
 
+function obrisiUnos(unos) {
+  const mesto = unosi.indexOf(unos);
+  unosi.splice(mesto, 1);
+  sacuvajUnose();
+  prikaziUnose();
+}
+
 function prikaziUnose() {
   lista.textContent = "";
 
   for (const unos of unosi) {
     const stavka = document.createElement("li");
     stavka.textContent = `${unos.datum}: ${unos.naziv}, ${unos.serije} x ${unos.ponavljanja}`;
+
+    const dugme = document.createElement("button");
+    dugme.textContent = "Obriši";
+    dugme.addEventListener("click", function () {
+      obrisiUnos(unos);
+    });
+
+    stavka.appendChild(dugme);
     lista.appendChild(stavka);
   }
 }
