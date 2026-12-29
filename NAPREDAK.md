@@ -1,6 +1,6 @@
 # Napredak
 
-**Sledeće:** korak 8 (pull request za granu `brisanje-unosa`, `merge`, pa `pull` na `main`)
+**Sledeće:** korak 9 (uključiti GitHub Pages za granu `main` i proveriti objavljenu aplikaciju)
 
 ## Plan
 
@@ -11,7 +11,7 @@
 - [x] 5. Čuvanje unosa posle zatvaranja pregledača (localStorage)
 - [x] 6. Povezivanje sa GitHub-om (`remote`, `push`)
 - [x] 7. Brisanje unosa, na posebnoj grani (branch)
-- [ ] 8. Pull request, `merge` i `pull`
+- [x] 8. Pull request, `merge` i `pull`
 - [ ] 9. Objavljivanje preko GitHub Pages
 - [ ] 10. Samostalna mala izmena, od koda do objave
 
