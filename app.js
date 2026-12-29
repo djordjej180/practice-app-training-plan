@@ -1,6 +1,8 @@
 const forma = document.getElementById("forma");
 const lista = document.getElementById("lista");
-const unosi = [];
+const unosi = JSON.parse(localStorage.getItem("unosi")) || [];
+
+prikaziUnose();
 
 forma.addEventListener("submit", function (dogadjaj) {
   dogadjaj.preventDefault();
@@ -13,9 +15,14 @@ forma.addEventListener("submit", function (dogadjaj) {
   };
 
   unosi.push(unos);
+  sacuvajUnose();
   prikaziUnose();
   forma.reset();
 });
+
+function sacuvajUnose() {
+  localStorage.setItem("unosi", JSON.stringify(unosi));
+}
 
 function prikaziUnose() {
   lista.textContent = "";

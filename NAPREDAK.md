@@ -1,13 +1,13 @@
 # Napredak
 
-**Sledeće:** korak 4 (`app.js` je napravljen, ostaju vežba čitanja greške i commit)
+**Sledeće:** korak 5 (čuvanje u localStorage je dodato, ostaju provera i commit)
 
 ## Plan
 
 - [x] 1. Terminal i podešavanje git-a (ime, email, `git init`)
 - [x] 2. HTML stranica sa formom za unos i prvi commit (`status`, `add`, `commit`)
 - [x] 3. Izgled stranice (CSS); `log`, `diff` i vraćanje izmena
-- [ ] 4. Dugme "Dodaj" prikazuje vežbu u listi (JavaScript); čitanje grešaka u pregledaču
+- [x] 4. Dugme "Dodaj" prikazuje vežbu u listi (JavaScript); čitanje grešaka u pregledaču
 - [ ] 5. Čuvanje unosa posle zatvaranja pregledača (localStorage)
 - [ ] 6. Povezivanje sa GitHub-om (`remote`, `push`)
 - [ ] 7. Brisanje unosa, na posebnoj grani (branch)
