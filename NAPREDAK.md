@@ -1,0 +1,21 @@
+# Napredak
+
+**Sledeće:** korak 2 (`index.html` je napravljen, ostaje prvi commit)
+
+## Plan
+
+- [x] 1. Terminal i podešavanje git-a (ime, email, `git init`)
+- [ ] 2. HTML stranica sa formom za unos i prvi commit (`status`, `add`, `commit`)
+- [ ] 3. Izgled stranice (CSS); `log`, `diff` i vraćanje izmena
+- [ ] 4. Dugme "Dodaj" prikazuje vežbu u listi (JavaScript); čitanje grešaka u pregledaču
+- [ ] 5. Čuvanje unosa posle zatvaranja pregledača (localStorage)
+- [ ] 6. Povezivanje sa GitHub-om (`remote`, `push`)
+- [ ] 7. Brisanje unosa, na posebnoj grani (branch)
+- [ ] 8. Pull request, `merge` i `pull`
+- [ ] 9. Objavljivanje preko GitHub Pages
+- [ ] 10. Samostalna mala izmena, od koda do objave
+
+## Beleške
+
+- 2026-12-29: Plan je odobren. Windows 10 Home, git 2.56.1 je već instaliran, korisnik ima GitHub nalog.
+- Za git email koristiti GitHub-ovu zaštitnu (noreply) adresu, jer će projekat biti javan.
