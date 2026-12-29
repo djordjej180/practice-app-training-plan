@@ -36,7 +36,7 @@ function prikaziUnose() {
 
   for (const unos of unosi) {
     const stavka = document.createElement("li");
-    stavka.textContent = `${unos.datum}: ${unos.naziv}, ${unos.serije} x ${unos.ponavljanja}`;
+    stavka.textContent = `${unos.datum}: ${unos.naziv}, ${unos.serije} serije po ${unos.ponavljanja} ponavljanja`;
 
     const dugme = document.createElement("button");
     dugme.textContent = "Obriši";

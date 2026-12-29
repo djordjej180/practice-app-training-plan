@@ -1,6 +1,8 @@
 # Napredak
 
-**Sledeće:** korak 9 (uključiti GitHub Pages za granu `main` i proveriti objavljenu aplikaciju)
+**Sledeće:** korak 10 (korisnik samostalno menja tekst unosa u listi i objavljuje izmenu)
+
+**Objavljena aplikacija:** https://djordjej180.github.io/practice-app-training-plan/
 
 ## Plan
 
@@ -12,7 +14,7 @@
 - [x] 6. Povezivanje sa GitHub-om (`remote`, `push`)
 - [x] 7. Brisanje unosa, na posebnoj grani (branch)
 - [x] 8. Pull request, `merge` i `pull`
-- [ ] 9. Objavljivanje preko GitHub Pages
+- [x] 9. Objavljivanje preko GitHub Pages
 - [ ] 10. Samostalna mala izmena, od koda do objave
 
 ## Beleške
