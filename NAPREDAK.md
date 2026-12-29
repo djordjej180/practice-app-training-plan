@@ -1,6 +1,6 @@
 # Napredak
 
-**Sledeće:** korak 6 (napraviti repozitorijum na GitHub-u, pa `remote` i `push`)
+**Sledeće:** korak 7 (na grani `brisanje-unosa` je dodat kod za brisanje, ostaju provera, commit i push grane)
 
 ## Plan
 
@@ -9,7 +9,7 @@
 - [x] 3. Izgled stranice (CSS); `log`, `diff` i vraćanje izmena
 - [x] 4. Dugme "Dodaj" prikazuje vežbu u listi (JavaScript); čitanje grešaka u pregledaču
 - [x] 5. Čuvanje unosa posle zatvaranja pregledača (localStorage)
-- [ ] 6. Povezivanje sa GitHub-om (`remote`, `push`)
+- [x] 6. Povezivanje sa GitHub-om (`remote`, `push`)
 - [ ] 7. Brisanje unosa, na posebnoj grani (branch)
 - [ ] 8. Pull request, `merge` i `pull`
 - [ ] 9. Objavljivanje preko GitHub Pages
